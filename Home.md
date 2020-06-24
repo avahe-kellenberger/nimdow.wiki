@@ -1,9 +1,15 @@
-Welcome to the nimdow wiki!
+Welcome to the Nimdow wiki!
 
+# Table of Contents
+
+1. [Settings Table](#settings)
+2. [Controls Table](#controls)
+3. [Autostarting Programs](#autostart)
+4. [Starting External Processes with Keybindings](#external)
 
 # User Configuration File
 
-## Settings Table
+## Settings Table <a name="settings"></a>
 
 The settings table `[settings]` is used to define default values; all settings are listed below.
 ***
@@ -26,7 +32,7 @@ The settings table `[settings]` is used to define default values; all settings a
 
 `barFonts` - A list of fonts (in order of priority) used to render text on the bar
 
-## Controls table
+## Controls Table <a name="controls"></a>
 
 The controls table `[controls]` defines keybindings that control the window manager.
 
@@ -65,3 +71,32 @@ Each action/control has a list of modifiers (which must all be pressed), and a l
 
 `toggleFloating` - Toggles the floating state of the selected window
 
+## Autostarting Programs <a name="autostart"></a>
+
+The autostart table `[autostart]` allows for a list of strings which will be executed by your shell when Nimdow is first started.
+
+Example:
+
+```
+[autostart]
+exec = [
+  "firefox",
+  "st"
+]
+```
+
+## Starting External Processes with Keybindings <a name="external"></a>
+
+To declare a keybinding to start an external process, use the format below:
+
+```
+[[startProcess]]
+command = "dmenu_run"
+keys = [ "p" ]
+modifiers = [ "super" ]
+
+[[startProcess]]
+command = "maim -sou > out.png"
+keys = [ "s" ]
+modifiers = [ "super", "shift" ]
+```
