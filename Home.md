@@ -33,3 +33,35 @@ The controls table `[controls]` defines keybindings that control the window mana
 Each action/control has a list of modifiers (which must all be pressed), and a list of keys (where *any* could be pressed), to trigger the action/control.
 ***
 
+`focusPrevious` - Focuses the previous window
+
+`focusNext` - Focuses the next window
+
+`moveWindowPrevious` - Moves the window to the previous position in the window stack
+
+`moveWindowNext` - Moves the window to the next position in the window stack
+
+`toggleFullscreen` - Toggles the fullscreen state of the selected window
+
+`destroySelectedWindow` - Destroys the selected window
+
+`moveWindowToTag` - Moves the selected window to the tag associated with the pressed number
+
+`goToTag` - Views the selected tag
+
+`goToPreviousTag` - Views the previously viewed tag
+
+`focusPreviousMonitor` - Focuses the previous monitor (wraps around to the last monitor)
+
+`focusNextMonitor` - Focuses the next monitor (wraps around to the first monitor)
+
+`moveWindowToPreviousMonitor` - Moves the selected window to the previous monitor
+
+`moveWindowToNextMonitor` - Moves the selected window to the next monitor
+
+`increaseMasterCount` - Increases the number of master windows in the layout
+
+`decreaseMasterCount` - Decreases the number of master windows in the layout
+
+`toggleFloating` - Toggles the floating state of the selected window
+
