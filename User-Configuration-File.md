@@ -35,6 +35,8 @@ The controls table `[controls]` defines keybindings that control the window mana
 Each action/control has a list of modifiers (which must all be pressed), and a list of keys (where *any* could be pressed), to trigger the action/control.
 ***
 
+`reloadConfig` - Reloads all settings from your config file
+
 `focusPrevious` - Focuses the previous window
 
 `focusNext` - Focuses the next window
