@@ -55,6 +55,10 @@ Each action/control has a list of modifiers (which must all be pressed), and a l
 
 `goToPreviousTag` - Views the previously viewed tag
 
+`toggleTagView` - Toggles the visibility of a tag
+
+`toggleWindowTag` - Toggles the assignment of a window to a tag
+
 `focusPreviousMonitor` - Focuses the previous monitor (wraps around to the last monitor)
 
 `focusNextMonitor` - Focuses the next monitor (wraps around to the first monitor)
