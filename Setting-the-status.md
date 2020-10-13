@@ -1,5 +1,8 @@
 Nimdow's bar allows users to easy add text on the right-hand side - this is the `status` section.
 
+The status is the text read from the root window's name property, which can be set with `xsetroot -name "My status"`.
+This is the exact same way `dwm` manages its status. I recommend [reading their page](https://dwm.suckless.org/status_monitor/) about setting statuses.
+
 The status supports plaintext, emojis, and colors (via ANSI escape codes).
 
 ### Example with emojis
