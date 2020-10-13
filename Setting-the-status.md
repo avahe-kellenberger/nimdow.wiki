@@ -23,5 +23,5 @@ magenta=$'\e[35m'
 cyan=$'\e[36m'
 white=$'\e[0m'
 
-xsetroot -name "Hello, ${red}world!"
+xsetroot -name "Hello, ${red}world"
 ```
