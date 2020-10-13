@@ -8,7 +8,7 @@ The status supports plaintext, emojis, and colors (via ANSI escape codes).
 
 ### Example with colors
 
-`xsetroot -name "Hello, \e[1;31mworld!\e[0m"`
+`xsetroot -name "$(echo "Hello, \e[1;31mworld!\e[0m")"`
 
 If writing a shell script, it may be easier to set variables for these colors.
 
