@@ -18,6 +18,8 @@ The settings table `[settings]` is used to define default values; all settings a
 
 `borderColorUnfocused` - The color of the border of unfocused windows (hex value, e.g. `#22CC11`)
 
+`borderColorUrgent` - The color of the border of urgent windows (hex value, e.g. `#22CC11`)
+
 `barHeight` - The height of the built-it status bar
 
 `barBackgroundColor` - The background color of the status bar (hex value, e.g. `#22CC11`)
@@ -25,6 +27,8 @@ The settings table `[settings]` is used to define default values; all settings a
 `barForegroundColor` - The foreground color of the status bar (hex value, e.g. `#22CC11`)
 
 `barSelectionColor` - The selection color of the status bar (hex value, e.g. `#22CC11`)
+
+`barUrgentColor` - The urgent color of the status bar (hex value, e.g. `#22CC11`)
 
 `barFonts` - A list of fonts (in order of priority) used to render text on the bar
 
@@ -72,6 +76,8 @@ Each action/control has a list of modifiers (which must all be pressed), and a l
 `decreaseMasterCount` - Decreases the number of master windows in the layout
 
 `toggleFloating` - Toggles the floating state of the selected window
+
+`jumpToUrgentWindow` - Finds and selects the first urgent window
 
 ## Autostarting Programs <a name="autostart"></a>
 
