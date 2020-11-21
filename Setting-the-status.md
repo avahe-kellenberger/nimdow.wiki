@@ -25,3 +25,9 @@ white=$'\e[0m'
 
 xsetroot -name "Hello, ${red}world"
 ```
+
+### Setting status for individual monitors
+
+Use the following syntax to set the status of individual monitors:
+
+`xsetroot -name "NIMDOW_MONITOR_INDEX=0 First Monitor NIMDOW_MONITOR_INDEX=1 Second Monitor"`
