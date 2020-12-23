@@ -4,6 +4,7 @@
 2. [Controls Table](#controls)
 3. [Autostarting Programs](#autostart)
 4. [Starting External Processes with Keybindings](#external)
+5. [Changing Text of Tags](#tagtext)
 
 ## Settings Table <a name="settings"></a>
 
@@ -85,7 +86,7 @@ The autostart table `[autostart]` allows for a list of strings which will be exe
 
 Example:
 
-```
+```toml
 [autostart]
 exec = [
   "firefox",
@@ -97,7 +98,7 @@ exec = [
 
 To declare a keybinding to start an external process, use the format below:
 
-```
+```toml
 [[startProcess]]
 command = "dmenu_run"
 keys = [ "p" ]
@@ -108,3 +109,31 @@ command = "maim -sou > out.png"
 keys = [ "s" ]
 modifiers = [ "super", "shift" ]
 ```
+
+## Changing Text of Tags <a name="tagtext"></a>
+
+Instead of using 1-9 for tag names, the user can specify other strings of characters.
+
+```toml
+[monitors]
+  [monitors.default.tags]
+  1.displayString = "one"
+  2.displayString = "two"
+
+  [monitors.1.tags]
+  2.displayString = "tag two"
+
+  [monitors.2.tags]
+  2.displayString = "🦀"
+```
+
+In this example,
+the default display strings for tags 1 and 2 are set to `one` and `two`, respectively.
+
+Monitor 1
+(the first monitor found)
+has its tag number 2's text set to `tag two`,
+which overrides the default.
+
+Monitor 2 has its tag number 2's text set to `🦀`
+(yes, even emojis can be used here).
