@@ -23,6 +23,10 @@ The settings table `[settings]` is used to define default values; all settings a
 
 `barHeight` - The height of the built-it status bar
 
+`windowTitlePosition` - The position in the bar to render the window title.
+
+Must be: `"center"`, `"centre"`, or `"left"`.
+
 `barBackgroundColor` - The background color of the status bar (hex value, e.g. `#22CC11`)
 
 `barForegroundColor` - The foreground color of the status bar (hex value, e.g. `#22CC11`)
