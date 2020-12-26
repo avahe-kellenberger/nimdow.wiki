@@ -64,6 +64,8 @@ Each action/control has a list of modifiers (which must all be pressed), and a l
 
 `goToPreviousTag` - Views the previously viewed tag
 
+`moveWindowToPreviousTag` - Moves the selected window to the previously viewed tag.
+
 `toggleTagView` - Toggles the visibility of a tag
 
 `toggleWindowTag` - Toggles the assignment of a window to a tag
