@@ -4,7 +4,8 @@
 2. [Controls Table](#controls)
 3. [Autostarting Programs](#autostart)
 4. [Starting External Processes with Keybindings](#external)
-5. [Changing Text of Tags](#tagtext)
+5. [Application Startup Rules](#apprules)
+6. [Changing Text of Tags](#tagtext)
 
 ## Settings Table <a name="settings"></a>
 
@@ -115,6 +116,44 @@ command = "maim -sou > out.png"
 keys = [ "s" ]
 modifiers = [ "super", "shift" ]
 ```
+
+## Application Startup Rules <a name="apprules"></a>
+
+Rules can be defined which determine which monitor and tags an application is placed when they are first started.
+
+```toml
+[[appRule]]
+class = "*Vivaldi*"
+instance = ""
+title = ""
+monitor = 1
+tags = [ 1, 4, 7 ]
+```
+
+According to the above,
+any window created which contains the text `Vivaldi`
+in its `WM_CLASS` property will start on monitor 1 (the first monitor),
+and will be available on tags `1`, `4`, and `7`.
+
+`class`, `instance`, and `title`:
+  - Are case sensitive
+  - Can be excluded
+  - Support `*` as a prefix and/or suffix
+
+**The first app rule that matches a specific application will be chosen;
+the others will not be considered.**
+
+### How do I find these properties?
+
+Use the program [xprop](https://gitlab.freedesktop.org/xorg/app/xprop).
+
+1. Start `xprop` in a terminal
+2. Click the application in which you want to find the properties
+3. The properties are output in the terminal
+
+If `WM_CLASS` has two properties,
+the first is the `instance` and the second is the `class`.
+`WM_NAME` is the `title`
 
 ## Changing Text of Tags <a name="tagtext"></a>
 
