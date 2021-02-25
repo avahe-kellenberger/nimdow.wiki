@@ -1,7 +1,11 @@
 The `nimdow` executable is also a cli client that can be used to communicate with a running `nimdow` process.
 
 While `nimdow` is being ran (as a window manager),
-execute any of the following commands to control Nimdow:
+execute any of the following commands to control Nimdow.
+
+(e.g. `nimdow --reload-config` in your terminal).
+
+## CLI Commands
 
 - `--reload-config` -
 Reloads all settings from your config file.
