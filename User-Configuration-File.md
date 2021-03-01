@@ -6,6 +6,7 @@
 4. [Starting External Processes with Keybindings](#external)
 5. [Application Startup Rules](#apprules)
 6. [Changing Text of Tags](#tagtext)
+6. [Setting the default number of master windows](#num-master-windows)
 
 ## Settings Table <a name="settings"></a>
 
