@@ -194,16 +194,17 @@ To set a default upon startup,
 you can do the following:
 
 ```toml
-[monitors.default.tags]
-# Set the number of master windows for all tags on all monitors.
-all.numMasterWindows = 2
+[monitors]
+  [monitors.default.tags]
+  # Set the number of master windows for all tags on all monitors.
+  all.numMasterWindows = 2
 
-[monitors.1.tags]
-# Set the number of master windows per-monitor.
-all.numMasterWindows = 3
-# Set the number of master windows per-tag. This overrides the `all` option.
-2.numMasterWindows = 1
+  [monitors.1.tags]
+  # Set the number of master windows per-monitor.
+  all.numMasterWindows = 3
+  # Set the number of master windows per-tag. This overrides the `all` option.
+  2.numMasterWindows = 1
 
-[monitors.2.tags]
-1.numMasterWindows = 4
+  [monitors.2.tags]
+  1.numMasterWindows = 4
 ```
