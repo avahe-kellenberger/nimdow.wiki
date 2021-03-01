@@ -182,3 +182,27 @@ which overrides the default.
 
 Monitor 2 has its tag number 2's text set to `🦀`
 (yes, even emojis can be used here).
+
+## Setting the default number of master windows <a name="num-master-windows"></a>
+
+By default,
+all tags have one master window.
+This can be changed with keybindings or the cli client while Nimdow is running.
+
+To set a default upon startup,
+you can do the following:
+
+```toml
+[monitors.default.tags]
+# Set the number of master windows for all tags on all monitors.
+all.numMasterWindows = 2
+
+[monitors.1.tags]
+# Set the number of master windows per-monitor.
+all.numMasterWindows = 3
+# Set the number of master windows per-tag. This overrides the `all` option.
+2.numMasterWindows = 1
+
+[monitors.2.tags]
+1.numMasterWindows = 4
+```
