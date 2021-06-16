@@ -88,6 +88,10 @@ Each action/control has a list of modifiers (which must all be pressed), and a l
 
 `jumpToUrgentWindow` - Finds and selects the first urgent window
 
+`increaseMasterWidth` - Increases the width of the master window
+
+`decreaseMasterWidth` - Decreases the width of the master window
+
 ## Autostarting Programs <a name="autostart"></a>
 
 The autostart table `[autostart]` allows for a list of strings which will be executed by your shell when Nimdow is first started.
