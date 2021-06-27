@@ -92,6 +92,10 @@ Each action/control has a list of modifiers (which must all be pressed), and a l
 
 `decreaseMasterWidth` - Decreases the width of the master window
 
+`moveWindowToScratchpad` - Moves the selected window to the scratchpad
+
+`popScratchpad` - Brings back the window most recently added to the scratchpad
+
 ## Autostarting Programs <a name="autostart"></a>
 
 The autostart table `[autostart]` allows for a list of strings which will be executed by your shell when Nimdow is first started.
