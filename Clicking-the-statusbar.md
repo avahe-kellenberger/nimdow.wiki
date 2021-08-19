@@ -1,10 +1,14 @@
-### Clicking the status bar
+## Navigating tags
 
-The status bar can be clicked. Clicking on any of the tags moves to that tag, similar to using the keyboard shortcut to go to that tag.
+Clicking on a tag in the statusbar moves to that tag, similar to using the keyboard shortcut to go to that tag.
+
+## Running processes on click
 
 Clicking the window title or the status can start a process in the same way keyboard shortcuts can.
 
 Simply create a `startProcess` entry with a `clickRegion` key enumerating the region you want the process to be run for.
+
+### Info provided on click
 
 The first region with index `0` is the window title,
 and the following regions are regions in the user set status.
