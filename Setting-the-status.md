@@ -26,6 +26,9 @@ white=$'\e[0m'
 xsetroot -name "Hello, ${red}world"
 ```
 
+We support up to 24-bit color.
+See [this page](https://en.wikipedia.org/wiki/ANSI_escape_code#24-bit) detailing how custom colors can be defined.
+
 ### Setting status for individual monitors
 
 Use the following syntax to set the status of individual monitors:
