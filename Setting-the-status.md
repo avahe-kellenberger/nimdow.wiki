@@ -29,6 +29,24 @@ xsetroot -name "Hello, ${red}world"
 We support up to 24-bit color.
 See [this page](https://en.wikipedia.org/wiki/ANSI_escape_code#24-bit) detailing how custom colors can be defined.
 
+### Controlling fonts
+
+Similar to how you would set colors in the status,
+you can now select fonts.
+
+A simple `\e[11m` would select the first font,
+`\e[12m` would select the second font (and so on up until `\e[19m`).
+
+To reset to the first font in your config (the default),
+you can use `\e[10m` to get the default font behavior
+or `\e[0m` to reset everything,
+including colors.
+
+You can of course also use the normal color commands along with this,
+so `\e[32;41;12m` would set a green foreground color,
+red background color,
+and font 2 (the second font in your config).
+
 ### Setting status for individual monitors
 
 Use the following syntax to set the status of individual monitors:
