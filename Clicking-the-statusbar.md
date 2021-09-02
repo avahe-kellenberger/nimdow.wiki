@@ -8,6 +8,13 @@ Clicking the window title or the status can start a process in the same way keyb
 
 Simply create a `startProcess` entry with a `clickRegion` key enumerating the region you want the process to be run for.
 
+Example:
+```toml
+[[startProcess]]
+command = "pavucontrol"
+clickRegion = 1
+```
+
 ## Info provided on click
 
 The first region with index `0` is the window title,
