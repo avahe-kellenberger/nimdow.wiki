@@ -62,7 +62,15 @@ Each action/control has a list of modifiers (which must all be pressed), and a l
 
 `moveWindowToTag` - Moves the selected window to the tag associated with the pressed number
 
+`moveWindowToLeftTag` - Moves the window to the tag on the left.
+
+`moveWindowToRightTag` - Moves the window to the tag on the right.
+
 `goToTag` - Views the selected tag
+
+`goToLeftTag` - Goes to the tag on the left.
+
+`goToRightTag` - Goes to the tag on the right.
 
 `goToPreviousTag` - Views the previously viewed tag
 
