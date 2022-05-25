@@ -24,3 +24,7 @@ Next add the xinerama layer onto these virtual displays
 DISPLAY=:4.0
 xmonad
 ```
+
+# Systray
+
+https://specifications.freedesktop.org/systemtray-spec/systemtray-spec-0.2.html#overview
