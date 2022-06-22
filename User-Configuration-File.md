@@ -39,6 +39,12 @@ Must be: `"center"`, `"centre"`, or `"left"`.
 
 `barFonts` - A list of fonts (in order of priority) used to render text on the bar
 
+`resizeStep` - Number of pixels to resize the master window (see increaseMasterWidth)
+
+`scratchpadWidth` - The default width of scratchpad windows
+
+`scratchpadHeight` - The default height of scratchpad windows
+
 ## Controls Table <a name="controls"></a>
 
 The controls table `[controls]` defines keybindings that control the window manager.
@@ -146,6 +152,11 @@ title = ""
 monitor = 1
 tags = [ 1, 4, 7 ]
 state = "floating" # "normal", "floating", and "fullscreen" are all valid.
+# The following only apply if the window is "floating"
+x = 100
+y = 400
+width = 800
+height = 600
 ```
 
 According to the above,
