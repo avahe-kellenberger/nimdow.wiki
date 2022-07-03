@@ -69,3 +69,17 @@ Toggles the floating state of the selected window.
 
 - `--jump-to-urgent-window` -
 Finds and selects the first urgent window.
+
+- `--increase-master-width` -
+Increases the width of the master window.
+
+- `--decrease-master-width` -
+Decreases the width of the master window.
+
+- `--move-window-to-scratchpad` -
+Moves the selected window to the scratchpad.
+
+- `--pop-scratchpad` -
+Brings back the window most recently added to the scratchpad.
+
+
