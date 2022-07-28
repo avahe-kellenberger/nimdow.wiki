@@ -82,4 +82,6 @@ Moves the selected window to the scratchpad.
 - `--pop-scratchpad` -
 Brings back the window most recently added to the scratchpad.
 
+- `--toggle-statusbar` -
+Hides or shows the status bar on the selected monitor.
 
