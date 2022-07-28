@@ -110,6 +110,10 @@ Each action/control has a list of modifiers (which must all be pressed), and a l
 
 `popScratchpad` - Brings back the window most recently added to the scratchpad
 
+`rotateClients` - Rotate clients clockwise, making the last window master
+
+`toggleStatusBar` - Hides or shows the status bar on the selected monitor
+
 ## Autostarting Programs <a name="autostart"></a>
 
 The autostart table `[autostart]` allows for a list of strings which will be executed by your shell when Nimdow is first started.
