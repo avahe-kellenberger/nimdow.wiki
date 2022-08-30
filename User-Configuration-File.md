@@ -15,7 +15,7 @@ The settings table `[settings]` is used to define default values; all settings a
 
 `gapSize` - The size of the gap between windows, and between windows to the edges of the screen
 
-`outterGap` - The size of the gap between windows and edges of the screen (overrides `gapSize`)
+`outerGap` - The size of the gap between windows and edges of the screen (overrides `gapSize`)
 
 `borderWidth` - The width of the border around each window
 
